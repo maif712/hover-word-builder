@@ -1,0 +1,58 @@
+export const users = [
+    {
+        id: 1,
+        name: "John Doe",
+        email: "john@example.com",
+        phoneNumber: "+1 234 567 8900",
+        isFavorite: false,
+    },
+    {
+        id: 2,
+        name: "Emma Wilson",
+        email: "emma@example.com",
+        phoneNumber: "+1 415 555 1001",
+        isFavorite: true,
+    },
+    {
+        id: 3,
+        name: "Michael Brown",
+        email: "michael@example.com",
+        phoneNumber: "+44 20 7946 0958",
+        isFavorite: false,
+    },
+    {
+        id: 4,
+        name: "Sophia Taylor",
+        email: "sophia@example.com",
+        phoneNumber: "+49 30 1234 5678",
+        isFavorite: true,
+    },
+    {
+        id: 5,
+        name: "William Johnson",
+        email: "william@example.com",
+        phoneNumber: "+33 1 42 68 53 00",
+        isFavorite: false,
+    },
+    {
+        id: 6,
+        name: "Olivia Martinez",
+        email: "olivia@example.com",
+        phoneNumber: "+61 2 9876 5432",
+        isFavorite: false,
+    },
+    {
+        id: 7,
+        name: "James Anderson",
+        email: "james@example.com",
+        phoneNumber: "+81 3 1234 5678",
+        isFavorite: true,
+    },
+    {
+        id: 8,
+        name: "Isabella Thomas",
+        email: "isabella@example.com",
+        phoneNumber: "+39 06 6982 1234",
+        isFavorite: false,
+    },
+];
